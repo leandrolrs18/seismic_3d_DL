@@ -1,0 +1,173 @@
+{
+  "model": "unet2d",
+  "parameters": 210206,
+  "parameters_millions": 0.2102,
+  "folds_executed": [
+    0
+  ],
+  "dice_per_class_mean_pct": [
+    36.6,
+    15.62,
+    19.34,
+    0.0,
+    0.0,
+    31.59
+  ],
+  "dice_per_class_std_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dice_overall_mean_pct": 17.19,
+  "dice_overall_std_pct": 0.0,
+  "voxel_accuracy_mean_pct": 23.7,
+  "inline_discontinuity_mean_pct": 31.677,
+  "folds": [
+    {
+      "fold": 0,
+      "model": "unet2d",
+      "parameters": 210206,
+      "parameters_millions": 0.2102,
+      "device": "cpu",
+      "train_mean": 12.3964,
+      "train_std": 2474.8735,
+      "val_region": [
+        [
+          0,
+          601
+        ],
+        [
+          0,
+          180
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "full_val_region": [
+        [
+          0,
+          601
+        ],
+        [
+          0,
+          180
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "evaluation_voxels": 27585900,
+      "evaluation_is_cropped": false,
+      "total_time_sec": 45.79,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.387214,
+          "lr": 0.0009045084971874737,
+          "time_sec": 0.86
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.336435,
+          "lr": 0.0006545084971874737,
+          "time_sec": 0.37
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.30989,
+          "lr": 0.00034549150281252633,
+          "time_sec": 0.34
+        },
+        {
+          "epoch": 4,
+          "train_loss": 1.278359,
+          "lr": 9.549150281252633e-05,
+          "time_sec": 0.32
+        },
+        {
+          "epoch": 5,
+          "train_loss": 1.261194,
+          "lr": 0.0,
+          "time_sec": 0.33
+        }
+      ],
+      "dice_per_class": [
+        0.365969,
+        0.156227,
+        0.193402,
+        1e-06,
+        0.0,
+        0.315924
+      ],
+      "dice_mean": 0.171921,
+      "iou_per_class": [
+        0.223967,
+        0.084733,
+        0.107053,
+        1e-06,
+        0.0,
+        0.187595
+      ],
+      "iou_mean": 0.100558,
+      "voxel_accuracy": 0.236992,
+      "inline_discontinuity": 0.316765,
+      "gt_inline_discontinuity": 0.001366,
+      "confusion_matrix": [
+        [
+          1663254,
+          11289,
+          3257555,
+          431,
+          0,
+          1145766
+        ],
+        [
+          981216,
+          695044,
+          3198050,
+          2721,
+          0,
+          2684180
+        ],
+        [
+          85948,
+          400367,
+          1635001,
+          1165,
+          0,
+          1974385
+        ],
+        [
+          67407,
+          1027,
+          1446474,
+          2,
+          0,
+          1196371
+        ],
+        [
+          66357,
+          32874,
+          476806,
+          37,
+          0,
+          875305
+        ],
+        [
+          147113,
+          196034,
+          2797058,
+          2338,
+          0,
+          2544325
+        ]
+      ]
+    }
+  ]
+}

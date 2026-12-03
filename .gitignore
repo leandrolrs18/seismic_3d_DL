@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.uv-cache/
+.cache/
+.pptx-build/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Dados brutos e volumes 3D processados (grandes demais para o Git)
+*.zip
+*.sgy
+*.segy
+*.cbvs
+data/raw/
+data/processed/*.npy
+data/processed/*.npz
+
+# Checkpoints pesados de modelos (mantendo métricas JSON e figuras leves)
+outputs/runs/**/*.pt
+outputs/runs/**/*.pth
+outputs/runs/**/config.json

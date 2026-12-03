@@ -1,0 +1,99 @@
+{
+  "dataset": "Netherlands North Sea F3 Block (Real 3D Seismic + Horizons)",
+  "source_archive": "F3_Demo_2023.zip",
+  "shape": [
+    601,
+    901,
+    255
+  ],
+  "inline_range": [
+    100,
+    700
+  ],
+  "crossline_range": [
+    300,
+    1200
+  ],
+  "segy_info": {
+    "dt_ms": 4.0,
+    "ns_raw": 462,
+    "delrt_ms": 4,
+    "n_traces_total": 600515,
+    "populated_grid_pct": 100.0,
+    "twt_window_ms": [
+      252.0,
+      1268.0
+    ]
+  },
+  "amplitude_stats": {
+    "min": -32380.0,
+    "max": 32767.0,
+    "mean": 1.54224693775177,
+    "std": 2448.888427734375
+  },
+  "horizons": {
+    "Shallow": {
+      "coverage_pct": 98.89,
+      "twt_min_ms": 332.77,
+      "twt_median_ms": 444.96,
+      "twt_max_ms": 499.0
+    },
+    "FS8": {
+      "coverage_pct": 98.83,
+      "twt_min_ms": 425.36,
+      "twt_median_ms": 614.37,
+      "twt_max_ms": 860.46
+    },
+    "FS7": {
+      "coverage_pct": 98.51,
+      "twt_min_ms": 457.44,
+      "twt_median_ms": 669.2,
+      "twt_max_ms": 1026.17
+    },
+    "Truncation": {
+      "coverage_pct": 98.99,
+      "twt_min_ms": 458.44,
+      "twt_median_ms": 839.06,
+      "twt_max_ms": 1070.77
+    },
+    "MFS4": {
+      "coverage_pct": 99.0,
+      "twt_min_ms": 558.27,
+      "twt_median_ms": 980.62,
+      "twt_max_ms": 1097.94
+    }
+  },
+  "classes": {
+    "1": {
+      "name": "Intervalo 1: acima de Shallow",
+      "voxels": 25392015,
+      "percentage": 18.39
+    },
+    "2": {
+      "name": "Intervalo 2: Shallow–FS8",
+      "voxels": 25863653,
+      "percentage": 18.73
+    },
+    "3": {
+      "name": "Intervalo 3: FS8–FS7",
+      "voxels": 10711933,
+      "percentage": 7.76
+    },
+    "4": {
+      "name": "Intervalo 4: FS7–Truncation",
+      "voxels": 16453519,
+      "percentage": 11.92
+    },
+    "5": {
+      "name": "Intervalo 5: Truncation–MFS4",
+      "voxels": 17948429,
+      "percentage": 13.0
+    },
+    "6": {
+      "name": "Intervalo 6: abaixo de MFS4",
+      "voxels": 41713206,
+      "percentage": 30.21
+    }
+  },
+  "elapsed_seconds": 17.59
+}

@@ -1,0 +1,149 @@
+{
+  "model": "unet3d",
+  "parameters": 2511574,
+  "parameters_millions": 2.5116,
+  "folds_executed": [
+    0
+  ],
+  "dice_per_class_mean_pct": [
+    0.0,
+    0.0,
+    26.63,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dice_per_class_std_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dice_overall_mean_pct": 4.44,
+  "dice_overall_std_pct": 0.0,
+  "voxel_accuracy_mean_pct": 15.36,
+  "inline_discontinuity_mean_pct": 0.0,
+  "folds": [
+    {
+      "fold": 0,
+      "model": "unet3d",
+      "parameters": 2511574,
+      "parameters_millions": 2.5116,
+      "device": "cpu",
+      "train_mean": 12.3964,
+      "train_std": 2474.8735,
+      "val_region": [
+        [
+          284,
+          316
+        ],
+        [
+          74,
+          106
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "full_val_region": [
+        [
+          0,
+          601
+        ],
+        [
+          0,
+          180
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "evaluation_voxels": 261120,
+      "evaluation_is_cropped": true,
+      "total_time_sec": 2.19,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.456442,
+          "lr": 0.0,
+          "time_sec": 1.18
+        }
+      ],
+      "dice_per_class": [
+        0.0,
+        0.0,
+        0.266325,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice_mean": 0.044388,
+      "iou_per_class": [
+        0.0,
+        0.0,
+        0.153619,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "iou_mean": 0.025603,
+      "voxel_accuracy": 0.153619,
+      "inline_discontinuity": 0.0,
+      "gt_inline_discontinuity": 0.001522,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          57908,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          70124,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          40113,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          27316,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          13106,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          52553,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

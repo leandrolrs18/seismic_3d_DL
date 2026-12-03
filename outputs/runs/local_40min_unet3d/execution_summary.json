@@ -1,0 +1,11 @@
+{
+  "budget_minutes": 40.0,
+  "elapsed_minutes": 35.7,
+  "clock": "time.monotonic in outer runner",
+  "model": "unet3d",
+  "config": "configs/f3_local_40min_unet3d.json",
+  "metrics": {
+    "dice_macro_pct": 5.75,
+    "voxel_accuracy_pct": 20.64
+  }
+}
